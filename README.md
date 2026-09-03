@@ -1,4 +1,19 @@
-# CobraSEC Red Team Labs
+<p align="center">
+  <img src="assets/banner.png" alt="CobraSEC · Red Arsenal · cobra-redteam-labs" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CobraSEC-Red_Arsenal-ef4444?style=for-the-badge&labelColor=1a0a0a">
+  <img src="https://img.shields.io/badge/License-MIT-f87171?style=for-the-badge&labelColor=1a0a0a">
+  <img src="https://img.shields.io/badge/Python-3.x-fca5a5?style=for-the-badge&labelColor=1a0a0a">
+  <img src="https://img.shields.io/badge/Status-Active-16a34a?style=for-the-badge&labelColor=1a0a0a">
+</p>
+
+<h1 align="center">cobra-redteam-labs</h1>
+<p align="center"><b>Red-team practice labs & exercises</b><br><sub><i>CobraSEC · Offense informs Defense.</i></sub></p>
+
+---
+
 
 Hands-on labs for learning to **find, prove, and fix** the web vulnerabilities that matter in a real
 red-team engagement. Every lab is a **matched pair** — a deliberately vulnerable target and a
