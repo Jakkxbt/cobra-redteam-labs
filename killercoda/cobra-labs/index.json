@@ -1,0 +1,17 @@
+{
+  "title": "CobraSEC Red-Team Labs",
+  "description": "Hands-on deliberately-vulnerable web labs — SSTI, SSRF, IDOR, command injection, JWT and more. A disposable browser terminal; nothing to install, nothing on your machine.",
+  "difficulty": "beginner",
+  "time": "20-40 minutes",
+  "details": {
+    "intro": { "text": "intro.md", "background": "setup.sh" },
+    "steps": [
+      { "title": "Pick a lab", "text": "step1.md" },
+      { "title": "Break it", "text": "step2.md" },
+      { "title": "See the fix", "text": "step3.md" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "ubuntu" },
+  "interface": { "layout": "ml" }
+}
