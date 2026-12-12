@@ -3,7 +3,8 @@
 First, make sure setup finished (wait until this prints `ready`):
 
 ```
-while [ ! -f /tmp/cobra-ready ]; do sleep 2; done; echo ready
+while [ ! -f /tmp/cobra-ready ] && [ ! -f /tmp/cobra-failed ]; do sleep 2; done
+cat /tmp/cobra-failed 2>/dev/null || echo ready
 ```{{exec}}
 
 See every lab you can play:
