@@ -10,8 +10,9 @@ Each lab is a small web app with **two versions**:
 
 There are **no walkthroughs**. Every lab hands you the bug class and clues; landing it yourself is the point.
 
-> ⚠️ These apps are deliberately vulnerable. They only ever run here on `127.0.0.1`.
-> Never deploy them anywhere public.
+> ⚠️ These apps are deliberately vulnerable — that's the point. They run inside this throwaway
+> Killercoda box, which is wiped when you leave. Don't run them on your own machine or network,
+> and never deploy them anywhere public.
 
 The environment is still installing Python + the labs in the background. Give it a few seconds,
 then hit **Start** / the first step.
